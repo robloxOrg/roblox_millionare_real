@@ -1,0 +1,55 @@
+﻿Constante;Valor propuesto;Unidad;Estado;Nota
+Config.Stages.Count;8;etapas;Aprobado;"El equipo dijo ""unas 8""; cuántas salen en el lanzamiento está pendiente"
+Config.DayNight.DaySeconds;300;s;Aprobado;P-03
+Config.DayNight.NightSeconds;120;s;Aprobado;P-03
+Config.Stages[k].Height;150 · 350 · 550 · 750 · 950 · 1150 · 1350 · 1550;studs;Propuesto;T-04
+Config.World.DeliveryDistanceRef;300;studs;Propuesto;"T-04; referencia del cálculo de madres"
+Config.Stages[k].MotherSpeed;58 · 103 · 116 · 129 · 146 · 166 · 189 · 221;studs/s;Propuesto;
+Config.Mothers.WakeDelaySeconds;1,0;s;Propuesto;
+Config.Mothers.CatchRadius;8,0;studs;Propuesto;
+Config.Mothers.MotherFactorStage1;0,8;fracción;Propuesto;Holgura de la madre 1
+Config.Species[k].BaseFlightSpeed;50 · 56 · 63 · 70 · 79 · 88 · 99 · 111;studs/s;Propuesto;
+Config.Species[k].BaseDiveSpeed;75 · 84 · 94 · 105 · 118 · 132 · 148 · 166;studs/s;Propuesto;
+Config.Flight.ClimbFactor;0,6;fracción del vuelo;Propuesto;V-07
+Config.Species[k].MaxLevel;10 · 12 · 14 · 16 · 18 · 20 · 22 · 24;niveles;Propuesto;Igual para vuelo y picada
+Config.Species[k].StageGateLevel;6 · 8 · 9 · 10 · 11 · 12 · 14 · 15;niveles;Propuesto;Referencia de balance, no se valida en código
+Config.Upgrades.StatPerLevel;0,025;fracción;Propuesto;V-28
+Config.Upgrades.BaseCost[k];320 · 2900 · 13000 · 45000 · 150000 · 420000 · 1000000 · 2400000;monedas;Propuesto;
+Config.Upgrades.CostGrowth[k];1,62 · 1,41 · 1,35 · 1,31 · 1,27 · 1,24 · 1,20 · 1,19;factor;Propuesto;
+Config.Species.InitialStatRange;0,98 – 1,02;factor;Propuesto;GDD §3.3
+Config.Species[k].BaseIncome (común);1 · 2,5 · 6 · 15 · 38 · 95 · 240 · 600;monedas/s;Propuesto;
+Config.Rarity.Weights;75 · 25;%;Propuesto;V-30
+Config.Rarity.IncomeMult (rara);2;factor;Propuesto;
+Config.Variants.Weights;90 · 9 · 1;%;Propuesto;
+Config.Variants.IncomeMult;1 · 2 · 5;factor;Propuesto;REQ-45
+Config.Variants.StatMult;1 · 1 · 1;factor;PENDIENTE;"P-01; opción b: 1 · 1,05 · 1,10"
+Config.Species[k].KgMin;0,3 · 1,5 · 4 · 9 · 20 · 50 · 150 · 400;kg;Propuesto;Máximo = 3 × mínimo
+Config.Species.KgAffectsIncome;false;;PENDIENTE;P-01
+Config.Economy.SellSeconds;300;s de ingreso;PENDIENTE;V-27 opción a
+Config.Economy.StartingMoney;0;monedas;Propuesto;T-18
+Config.Economy.OfflineIncome;false;;PENDIENTE;"V-25; S-15"
+Config.Eggs.HatchTutorialSeconds;60;s;Propuesto;P-06
+Config.Eggs[k].HatchSeconds;90 · 150 · 240 · 400 · 660 · 1080 · 1800 · 2700;s;Propuesto;P-06
+Config.Farm.MaxIncubating;3;huevos;Propuesto;P-06
+Config.Farm.BaseCapacity;6;animales;Propuesto;P-02
+Config.Farm.CapacityPerLevel;2;animales;Propuesto;P-02
+Config.Farm.MaxCapacityLevel;7;niveles;Propuesto;P-02
+Config.Farm.CapacityCost[n];700 · 2100 · 6300 · 19000 · 57000 · 170000 · 510000;monedas;Propuesto;
+Config.Nests.NestsPerStage;4 · 4 · 3 · 3 · 3 · 3 · 3 · 3;nidos;Propuesto;P-05
+Config.Nests.EggPointsPerNest;3;puntos;Propuesto;P-05
+Config.Nests.RespawnSeconds[k];30 · 45 · 60 · 90 · 120 · 180 · 240 · 300;s;Propuesto;P-05
+Config.Nests.PickupHoldTutorial;1,0;s;Propuesto;V-05
+Config.Nests.PickupHoldSeconds[k];1,50 · 1,75 · 2,00 · 2,25 · 2,50 · 2,75 · 3,00 · 3,25;s;Propuesto;V-05
+Config.Combat.Attacks.PicotazoBasico;alcance 12, cono 60°, aturdimiento 1,5, cooldown 3,0;studs / ° / s;Propuesto;"P-04; clase Iniciales"
+Config.Combat.Attacks.PicotazoLargo;alcance 16, cono 60°, aturdimiento 2,0, cooldown 3,5;studs / ° / s;Propuesto;"P-04; clase Intermedios"
+Config.Combat.Attacks.AtaqueAvanzado;alcance 20, cono 70°, aturdimiento 2,5, cooldown 4,0;studs / ° / s;Propuesto;"P-04; clase Avanzados"
+Config.Combat.Attacks.AtaqueSuperior;alcance 24, cono 70°, aturdimiento 3,0, cooldown 4,5;studs / ° / s;Propuesto;"P-04; clase Superiores"
+Config.Combat.StunFallSpeed;15;studs/s;Propuesto;
+Config.Eggs.SuspendedSeconds;8;s;Propuesto;V-08
+Config.Eggs.SuspendedPickupHoldSeconds;0,5;s;Propuesto;V-08
+Config.Theft.StealHoldSeconds;3;s;Propuesto;V-16
+Config.Monetization.SkipHatchPrice[k];5 · 9 · 15 · 25 · 39 · 59 · 89 · 129;R$;Propuesto;T-09
+Config.Monetization.UpgradeLevelPrice[k];5 · 5 · 9 · 9 · 15 · 15 · 25 · 25;R$;Propuesto;T-09
+Config.Monetization.MaxRobuxLevelFraction;0,3;fracción del tope;PENDIENTE;V-26
+Config.Monetization.CapacityPrice[n];19 · 19 · 19 · 39 · 39 · 39 · 99;R$;Propuesto;T-09
+Config.Farm.MaxRobuxCapacityLevel;2;niveles;Propuesto;Sustituye el 5 de la especificación del Sistema 4
