@@ -221,7 +221,7 @@ Se activa si es de noche y `Protected = false` en mi granja.
 |---|---|---|---|---|
 | Banner persistente | Superior centro | "Tu granja está expuesta" con escudo roto | Atributos `DayPhase` y `Protected` | MVP |
 | Flecha a mi granja | Inferior izquierda | Dirección y distancia al corral | Posición de `CorralZone` | MVP |
-| Aviso de noche próxima | Superior centro | "La noche empieza en 15 s: vuelve a tu corral", 15 s antes del cambio | `PhaseEndsAt` | MVP |
+| Aviso de noche próxima | Superior centro | "La noche empieza en 20 s: vuelve a tu corral", `NightWarningSeconds` (20 s) antes del cambio | `PhaseEndsAt` | MVP |
 | Robo en curso | Sustituye al banner | "¡Te están robando a [especie]!", nombre del ladrón y marcador sobre él | `Notify AnimalStolen` + `CarryAnimalId` de los jugadores | MVP, marcador **PENDIENTE T-15** |
 | Consejo de recuperación | Bajo el aviso | "Golpéalo para recuperarlo". Si estoy a pie: "Monta un animal para perseguirlo". | Atributo `Mounted` propio | MVP |
 
@@ -449,7 +449,7 @@ Reglas de la cola (`NotificationController` y ScreenGui `Notifications`):
 | Golpe acertado | Marca en la retícula + sonido seco + nombre del objetivo | Media | `AttackResolved` (atacante = yo, `hit = true`) | "¡Golpe a [Jugador]!" | MVP |
 | Golpe fallado | Retícula con una X breve | Baja | `AttackResolved` (`hit = false`) | — | MVP |
 | Golpe recibido | Destello rojo + sacudida de cámara + sonido | Alta | `AttackResolved` (objetivo = yo) / `StunnedUntil` | — | MVP |
-| Noche en 15 s | Toast + campana | Media | `PhaseEndsAt` | "La noche empieza en 15 s: vuelve a tu corral" | MVP |
+| Noche en 20 s | Toast + campana | Media | `PhaseEndsAt` y `NightWarningSeconds` | "La noche empieza en 20 s: vuelve a tu corral" | MVP |
 | Anochecer | Banner + transición de luz | Alta si mi granja queda expuesta; si no, media | `DayPhase` | "Cae la noche: protege tu granja" | MVP |
 | Amanecer | Toast + sonido suave | Baja | `DayPhase` | "Amanece: tu granja está a salvo" | MVP |
 | Huevo entregado | Toast + sonido + efecto en la incubadora | Media | `StateDelta` (`eggs` añade uno) | "¡Huevo en eclosión! 1:30" | MVP |
